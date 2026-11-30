@@ -4,7 +4,7 @@ I like reading. I've been reading since the day I realised it was an option. I d
 
 So, now, at 24, it's no surprise that I have a 763-book TBR (To Be Read) list that I need to get through.
 
-But Goodreads is built like it's still 2016 (because it is), so I need a better solution to help me navigate my ever-growing list.
+But Goodreads is built like it's still 2016, so I need a better solution to help me navigate my ever-growing list.
 
 ## The Problem?
 
