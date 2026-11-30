@@ -1,7 +1,10 @@
-# A-bookworm-gets-tech-savvy-is-Amature-edition-
-Do you like reading? Becasue I do! A lot. started reading before I even knew the alphabet. At 24, I have a 763-book TBR and Goodreads isn't cutting it anymore. Time to build my own solution.
-
 # A Bookworm Gets Tech-Savvy-ish (Amateur Edition)
+
+I like reading. I've been reading since the day I realised it was an option. I didn't even know the alphabet very well, but I'd still read shop signs and repeat them out loud during car rides.
+
+So, now, at 24, it's no surprise that I have a 763-book TBR (To Be Read) list that I need to get through.
+
+But Goodreads is built like it's still 2016 (because it is), so I need a better solution to help me navigate my ever-growing list.
 
 ## The Problem?
 
